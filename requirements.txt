@@ -1,6 +1,6 @@
 requests
 pandas
 polyline
-streamlit
+streamlit==1.67.0
 plotly
 pytest
